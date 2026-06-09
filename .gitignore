@@ -3,3 +3,6 @@ dist
 drizzle
 .env
 *.db
+
+.vercel
+.env*
