@@ -1,6 +1,6 @@
 import "dotenv/config";
 import { serve } from "@hono/node-server";
-import app from "./app";
+import app from "./app.js";
 
 app.get("/uploads/*", async (c) => {
   const { readFile } = await import("node:fs/promises");

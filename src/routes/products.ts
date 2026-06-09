@@ -1,16 +1,16 @@
 import { Hono } from "hono";
 import { eq } from "drizzle-orm";
-import { db } from "../db";
-import { products } from "../db/schema";
-import { getStorage } from "../lib/storage";
-import { env } from "../lib/env";
+import { db } from "../db/index.js";
+import { products } from "../db/schema.js";
+import { getStorage } from "../lib/storage.js";
+import { env } from "../lib/env.js";
 import {
   createProductSchema,
   updateProductSchema,
   paginationSchema,
-} from "../lib/validators";
-import { auth } from "../middleware/auth";
-import { AppError } from "../lib/error-handler";
+} from "../lib/validators.js";
+import { auth } from "../middleware/auth.js";
+import { AppError } from "../lib/error-handler.js";
 
 const productsRouter = new Hono();
 

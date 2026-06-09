@@ -1,7 +1,7 @@
 import { createClient } from "@libsql/client";
 import { drizzle } from "drizzle-orm/libsql";
-import { env } from "../lib/env";
-import * as schema from "./schema";
+import { env } from "../lib/env.js";
+import * as schema from "./schema.js";
 
 const client = createClient({
   url: env.DATABASE_URL,

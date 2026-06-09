@@ -2,10 +2,10 @@ import "dotenv/config";
 import { Hono } from "hono";
 import { cors } from "hono/cors";
 import { logger } from "hono/logger";
-import { errorHandler } from "./lib/error-handler";
-import productsRouter from "./routes/products";
-import authRouter from "./routes/auth";
-import { env } from "./lib/env";
+import { errorHandler } from "./lib/error-handler.js";
+import productsRouter from "./routes/products.js";
+import authRouter from "./routes/auth.js";
+import { env } from "./lib/env.js";
 
 const app = new Hono();
 

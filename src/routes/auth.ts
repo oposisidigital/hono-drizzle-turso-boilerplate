@@ -2,12 +2,12 @@ import { Hono } from "hono";
 import { eq } from "drizzle-orm";
 import { compare, hash } from "bcryptjs";
 import { sign } from "hono/jwt";
-import { db } from "../db";
-import { users } from "../db/schema";
-import { env } from "../lib/env";
-import { registerSchema, loginSchema } from "../lib/validators";
-import { auth } from "../middleware/auth";
-import { AppError } from "../lib/error-handler";
+import { db } from "../db/index.js";
+import { users } from "../db/schema.js";
+import { env } from "../lib/env.js";
+import { registerSchema, loginSchema } from "../lib/validators.js";
+import { auth } from "../middleware/auth.js";
+import { AppError } from "../lib/error-handler.js";
 
 const authRouter = new Hono();
 
