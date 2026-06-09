@@ -6,6 +6,7 @@ export const products = sqliteTable("products", {
   description: text("description"),
   price: integer("price").notNull(),
   stock: integer("stock").notNull().default(0),
+  imageUrl: text("image_url"),
   createdAt: text("created_at").default("CURRENT_TIMESTAMP"),
   updatedAt: text("updated_at"),
 });
@@ -14,6 +15,7 @@ export const users = sqliteTable("users", {
   id: text("id").primaryKey(),
   email: text("email").notNull().unique(),
   name: text("name").notNull(),
+  passwordHash: text("password_hash").notNull(),
   createdAt: text("created_at").default("CURRENT_TIMESTAMP"),
   updatedAt: text("updated_at"),
 });
