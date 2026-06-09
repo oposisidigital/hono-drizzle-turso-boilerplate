@@ -1,9 +1,6 @@
 import "dotenv/config";
-
-process.env.STORAGE_TYPE ??= "local";
-
-const { serve } = await import("@hono/node-server");
-const { default: app } = await import("./app");
+import { serve } from "@hono/node-server";
+import app from "./app";
 
 app.get("/uploads/*", async (c) => {
   const { readFile } = await import("node:fs/promises");
